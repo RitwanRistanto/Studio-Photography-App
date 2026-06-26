@@ -1,0 +1,6 @@
+{
+  "name": "Studio Photo",
+  "description": "Professional photo editor with film presets, filters, and color grading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
